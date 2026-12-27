@@ -5,23 +5,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Information Technology and Quality Management">
     <title>Information Technology</title>
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header class="hero">
-
-        <nav class="navigation" aria-label="Main navigation">
-
+        <nav class="navigation">
             <div class="navigation-links">
                 <a href="#">Solutions &amp; Services</a>
                 <a href="#">Products</a>
@@ -32,163 +27,171 @@
 
             <a href="#" class="contact-button">Contact</a>
 
-            <button class="menu-toggle" type="button" aria-label="Open navigation">
-                <span></span>
+            <button class="menu-toggle" type="button" aria-label="Open menu">
                 <span></span>
                 <span></span>
             </button>
-
         </nav>
 
-        <main class="hero-content">
-
+        <div class="hero-content">
             <h1>
-                <span>Information</span>
-                <span>Technology</span>
-                <span>23 Years of</span>
-                <span>Experience</span>
+                <span>Information Technology</span>
+                <span>23 Years of Experience</span>
             </h1>
 
             <p class="hero-description">
-                We provide Project Management, Business Analysis, and Test
-                Management services with our expert team, who have gained
-                experience across different industries, helping our clients
-                maintain high quality standards.
+                We provide innovative technology solutions and professional services
+                to help businesses grow and succeed.
             </p>
 
-            <form class="newsletter" action="#" method="get">
-
-                <input
-                    type="email"
-                    name="email"
-                    placeholder="Subscribe to our newsletter"
-                    aria-label="Email address"
-                >
-
+            <form class="newsletter">
+                <input type="email" placeholder="Subscribe to our newsletter" aria-label="Email address">
                 <button type="submit">Subscribe</button>
-
             </form>
-
-        </main>
-
+        </div>
     </header>
 
-    <section class="services-section">
+    <main>
+        <section class="services-section">
+            <div class="services-intro">
+                <h2>Quality and Process Management</h2>
+                <p>
+                    We deliver comprehensive solutions designed to improve quality,
+                    optimize processes and support business development.
+                </p>
+            </div>
 
-        <div class="services-intro">
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img class="service-decoration" src="./assets/Ellipse pink.svg" alt="">
+                        <img class="service-main-icon" src="./assets/File.svg" alt="">
+                    </div>
+                    <h3>Document Analysis</h3>
+                    <p>
+                        We review documentation and requirements to ensure clarity,
+                        consistency and quality throughout the process.
+                    </p>
+                </article>
 
-            <h2>Quality and Process Management</h2>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img class="service-decoration" src="./assets/Ellipse purple.svg" alt="">
+                        <img class="service-main-icon" src="./assets/Star.svg" alt="">
+                    </div>
+                    <h3>Acceptance and Evaluation</h3>
+                    <p>
+                        We evaluate solutions against defined requirements
+                        and make sure they meet expected standards.
+                    </p>
+                </article>
 
-            <p>
-                We provide Project Management, Business Analysis, and Test
-                Management services through our experienced specialists
-                across different industries, helping our clients maintain
-                high quality standards.
-            </p>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img class="service-decoration" src="./assets/Ellipse light blue.svg" alt="">
+                        <img class="service-main-icon" src="./assets/Crown.svg" alt="">
+                    </div>
+                    <h3>Business Rules Analysis</h3>
+                    <p>
+                        We analyze business rules and processes to help create
+                        reliable and effective solutions.
+                    </p>
+                </article>
 
-        </div>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img class="service-decoration" src="./assets/Ellipse blue.svg" alt="">
+                        <img class="service-main-icon" src="./assets/ChartBar.svg" alt="">
+                    </div>
+                    <h3>Flow Diagrams</h3>
+                    <p>
+                        We map workflows and visualize processes to make
+                        complex systems easier to understand.
+                    </p>
+                </article>
 
-        <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img class="service-decoration" src="./assets/Ellipse red.svg" alt="">
+                        <img class="service-main-icon" src="./assets/ChartPieSlice.svg" alt="">
+                    </div>
+                    <h3>Stakeholder Analysis</h3>
+                    <p>
+                        We identify stakeholders, understand their needs
+                        and align project expectations.
+                    </p>
+                </article>
 
-            <article class="service-card">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img class="service-decoration" src="./assets/Ellipse yellow.svg" alt="">
+                        <img class="service-main-icon" src="./assets/FigmaLogo.svg" alt="">
+                    </div>
+                    <h3>Prototyping</h3>
+                    <p>
+                        We create prototypes to explore ideas, test concepts
+                        and improve the user experience.
+                    </p>
+                </article>
+            </div>
+        </section>
 
-                <div class="service-icon">
-                    <img class="service-decoration" src="./Ellipse 3-1.svg" alt="">
-                    <img class="service-main-icon" src="./File.svg" alt="">
+        <section class="testing-benefits">
+            <div class="testing-benefits__container">
+                <div class="testing-benefits__header">
+                    <h2>What Do We Deliver Through Test Management?</h2>
+                    <p>IoT-Enabled Solutions</p>
                 </div>
 
-                <h3>Document Analysis</h3>
+                <div class="testing-benefits__list">
+                    <div class="testing-benefit">
+                        <p>We Improve<br>Software Quality</p>
+                        <span class="testing-benefit__arrow">
+                            <img src="./assets/CaretCircleDoubleRight.svg" alt="">
+                        </span>
+                    </div>
 
-                <p>
-                    Clear documentation and structured analysis
-                    support every stage of the process.
-                </p>
+                    <div class="testing-benefit">
+                        <p>We Identify Potential<br>Errors Early</p>
+                        <span class="testing-benefit__arrow">
+                            <img src="./assets/CaretCircleDoubleRight.svg" alt="">
+                        </span>
+                    </div>
 
-            </article>
+                    <div class="testing-benefit">
+                        <p>We Prevent<br>Potential Risks</p>
+                        <span class="testing-benefit__arrow">
+                            <img src="./assets/CaretCircleDoubleRight.svg" alt="">
+                        </span>
+                    </div>
 
-            <article class="service-card">
+                    <div class="testing-benefit">
+                        <p>We Save Time<br>and Costs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <div class="service-icon">
-                    <img class="service-decoration" src="./Ellipse 3.svg" alt="">
-                    <img class="service-main-icon" src="./Star.svg" alt="">
+        <section class="quality-section">
+            <div class="quality-section__container">
+                <div class="quality-section__content">
+                    <h2>Quality and Process Management</h2>
+                    <p>
+                        We help businesses improve their processes through
+                        comprehensive quality management and professional
+                        consulting. Our approach combines experience,
+                        proven methods and practical solutions to support
+                        continuous improvement and business growth.
+                    </p>
+                    <a href="#" class="quality-section__button">Explore</a>
                 </div>
 
-                <h3>Acceptance and Evaluation</h3>
-
-                <p>
-                    Careful evaluation helps ensure that
-                    requirements and expectations are met.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">
-                    <img class="service-decoration" src="./Ellipse 1-1.svg" alt="">
-                    <img class="service-main-icon" src="./Crown.svg" alt="">
+                <div class="quality-section__image">
+                    <img src="./assets/Illustration top.png" alt="Team working together in a creative workspace">
                 </div>
-
-                <h3>Business Rules Analysis</h3>
-
-                <p>
-                    We identify and organize business rules
-                    to support effective decision-making.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">
-                    <img class="service-decoration" src="./Ellipse 4.svg" alt="">
-                    <img class="service-main-icon" src="./ChartBar.svg" alt="">
-                </div>
-
-                <h3>Flowcharts</h3>
-
-                <p>
-                    Visual diagrams make complex processes
-                    easier to understand and manage.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">
-                    <img class="service-decoration" src="./Ellipse 1.svg" alt="">
-                    <img class="service-main-icon" src="./ChartPieSlice.svg" alt="">
-                </div>
-
-                <h3>Package Analysis</h3>
-
-                <p>
-                    Detailed analysis helps organize solutions
-                    and improve project structure.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">
-                    <img class="service-decoration" src="./Ellipse 2.svg" alt="">
-                    <img class="service-main-icon" src="./FigmaLogo.svg" alt="">
-                </div>
-
-                <h3>Prototyping</h3>
-
-                <p>
-                    Interactive prototypes help visualize
-                    ideas and validate proposed solutions.
-                </p>
-
-            </article>
-
-        </div>
-
-    </section>
+            </div>
+        </section>
+    </main>
 
 </body>
 
